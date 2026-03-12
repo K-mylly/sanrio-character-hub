@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanrio - Criar Personagem</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>Universo Sanrio</h1>
+      <p>Crie o seu próprio personagem agora!</p>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="create-character.html">Criar Personagem</a>
+      </nav>
+    </div>
+    <img src="https://i.pinimg.com/736x/5f/ba/7c/5fba7c35d793a417c04fa0958406ac18.jpg" alt="Hello Kitty" class="header-icon" style="border-radius: 50%; width: 120px; height: 120px; object-fit: cover;">
+  </header>
+
+  <main class="draw-container">
+    <h2>Desenhe o seu personagem! 🤩</h2>
+    
+    <div class="toolbar">
+      <button onclick="setBrush('soft')">Esfumado</button>
+      <button onclick="setBrush('pen')">Caneta</button>
+      <button onclick="setBrush('pixel')">Pixel Art</button>
+      <button onclick="setBrush('eraser')">Borracha </button>
+      <input type="color" id="colorPicker" value="#ff69b4">
+      <button onclick="clearCanvas()">Limpar Tudo</button>
+      <button onclick="openSaveModal()" style="background-color: #ff69b4; color: white;">Salvar Personagem ✨</button>
+    </div>
+
+    <canvas id="paintCanvas" width="600" height="400"></canvas>
+  </main>
+
+  <div id="saveModal" class="popup-overlay" style="display: none;">
+    <div class="popup-card">
+      <h3>Quase lá!</h3>
+      <p>Dê uma identidade ao seu personagem:</p>
+      <input type="text" id="charName" placeholder="Nome do Personagem" class="input-sanrio">
+      <input type="text" id="charNick" placeholder="Apelido" class="input-sanrio">
+      <input type="number" id="charYear" placeholder="Ano de Criação" class="input-sanrio" value="2026">
+      
+      <div style="margin-top: 15px;">
+        <button class="wiki-btn" onclick="confirmSave()">Confirmar e Salvar</button>
+        <button onclick="closeModal()" style="background: none; border: none; color: gray; cursor: pointer; margin-left: 10px;">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/create-character.js"></script>
+</body>
+</html>

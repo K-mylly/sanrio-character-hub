@@ -1,0 +1,211 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff5fa;
+  color: #333;
+}
+header {
+  background-color: #fdcfdd; /* A cor da faixa rosa (mesma do seu footer) */
+  padding: 40px 20px;       /* O '20px' alinha horizontalmente com a section abaixo */
+  margin-bottom: 20px;      /* Dá um espaço entre a faixa rosa e o conteúdo principal */
+}
+
+header h1 {
+  margin-top: 0;            /* Remove o espaço em branco padrão no topo do título */
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+/* Ajuste opcional para os links ficarem mais visíveis na faixa rosa */
+header nav {
+  margin-top: 15px;
+}
+
+header nav a {
+  color: #333;
+  text-decoration: none;
+  margin-right: 20px;       /* Espaçamento entre os links */
+  margin-left: 0;           /* Garante que o primeiro link comece alinhado à esquerda */
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+header {
+  background-color: #fce4ec;
+  padding: 0 20px; /* 0 no topo/baixo e 20px nas laterais */
+  display: flex;
+  justify-content: space-between; /* Texto na esquerda, imagem na direita */
+  align-items: flex-end; /* Alinha os itens pela base (perfeito para a Kitty) */
+  margin-bottom: 20px;
+  min-height: 180px; /* Garante uma altura mínima para a faixa */
+}
+
+.header-content {
+  padding: 30px 0; /* Dá o espaço interno apenas no texto */
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.header-icon {
+  width: 120px;       /* Largura igual à altura para ser um círculo perfeito */
+  height: 120px;      /* Altura igual à largura */
+  border-radius: 50%; /* O segredo para ficar redondo */
+  object-fit: cover;  /* Faz a imagem preencher o círculo sem esticar */
+  border: 4px solid white; /* Uma bordinha branca para dar um charme */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra leve */
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+/* Alinhando o título da seção com o cabeçalho */
+.characters-section h2 {
+  margin-left: 0; 
+}
+
+.characters-section {
+  padding: 20px;
+}
+
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #ffe4ec;
+}
+.character-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.character-card:hover {
+  transform: scale(1.03);
+}
+
+.character-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.character-card h3 {
+  margin: 5px 0;
+  color: #ff69b4;
+}
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 350px;
+  max-height: 90vh;
+  overflow-y: auto;
+  text-align: center;
+  position: relative;
+  animation: fadeIn 0.2s ease;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.wiki-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px;
+  background: pink;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.draw-container {
+  text-align: center;
+  padding: 20px;
+}
+
+#paintCanvas {
+  background-color: white;
+  border: 5px solid #ffe4ec;
+  border-radius: 15px;
+  cursor: crosshair;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  touch-action: none; /* Importante para desenhar no celular */
+}
+
+.toolbar {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.toolbar button {
+  background: white;
+  border: 2px solid #ff69b4;
+  color: #ff69b4;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.toolbar button:hover {
+  background: #ff69b4;
+  color: white;
+}
+.input-sanrio {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #ffe4ec;
+  border-radius: 10px;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.input-sanrio:focus {
+  border-color: #ff69b4;
+}
+.characters-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* http://localhost:8080/pages/index.html
